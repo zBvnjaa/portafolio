@@ -1,0 +1,3 @@
+[build]
+  base = "Portafolio-bvnjaamain"
+  command = "npm install && npm run build"
